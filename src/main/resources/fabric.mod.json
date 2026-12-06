@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "anonymous-utils",
+	"version": "${version}",
+	"name": "Anonymous Utils",
+	"description": "A lightweight client-side utility mod featuring modular HUDs for armor durability, status effects, coordinates, direction, and durability warnings, with an integrated configuration screen.",
+	"authors": [
+		"Anonymous Modder"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/anonymous-utils/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.anonymous.utils.AnonymousUtils"
+		],
+		"client": [
+			"dev.anonymous.utils.client.AnonymousUtilsClient"
+		]
+	},
+	"mixins": [
+		"anonymous-utils.mixins.json",
+		{
+			"config": "anonymous-utils.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
