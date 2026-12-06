@@ -42,3 +42,13 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 ## Author
 
 **Anonymous Modder**
+
+## What's new in 1.1.0
+
+- **FPS HUD** — displays the current frame rate.
+- **Ping HUD** — displays server latency when available.
+- **Biome HUD** — displays the current biome.
+- **HUD Layout Editor** — drag HUD panels to reposition them and adjust their scale.
+- **Persistent settings** — HUD positions, scales, and module toggles are saved automatically.
+
+See [CHANGELOG.md](CHANGELOG.md) for release notes.

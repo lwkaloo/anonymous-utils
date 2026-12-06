@@ -3,7 +3,7 @@
 	"id": "anonymous-utils",
 	"version": "${version}",
 	"name": "Anonymous Utils",
-	"description": "A lightweight client-side utility mod featuring modular HUDs for armor durability, status effects, coordinates, direction, and durability warnings, with an integrated configuration screen.",
+	"description": "A lightweight client-side utility mod featuring seven configurable HUD modules for armor durability, status effects, coordinates, durability warnings, FPS, ping, and biome information, with a draggable HUD layout editor.",
 	"authors": [
 		"Anonymous Modder"
 	],
