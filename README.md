@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="src/main/resources/assets/anonymous-utils/icon.png" width="160">
+</p>
+
 # Anonymous Utils
 
 **A lightweight client-side utility mod for Minecraft.**
